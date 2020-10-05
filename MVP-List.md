@@ -17,3 +17,4 @@
 
 # Bonus:
 * Users can see a "trends" graph that shows future fantasy predictions based on performance data.
+* Users can add players to a "Watched" list that will give them a quick lookup of the stats for players they are interested in picking up.
