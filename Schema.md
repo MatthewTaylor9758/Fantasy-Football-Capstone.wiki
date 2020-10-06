@@ -21,16 +21,22 @@
 | name | string | not null |
 
 <ul>
-<li>Teams have many taken-players</li>
+<li>Teams have many players</li>
 </ul>
 
-# Taken-Players
+# Players
 
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
-| id | integer | not null, primary key, unique |
-| name | string | not null, unique |
+| id | integer | not null, unique, primary key |
+| fullName | string | not null, unique |
+| firstName | string | not null |
+| lastName | string | not null |
+| nflTeam | string | not null |
+| position | string | not null |
+| height | string | not null |
+| weight | integer | not null |
+| dob | string | not null |
+| college | string | not null |
+| available | boolean | not null |
 
-<ul>
-<li>Taken-Players have one team</li>
-</ul>
