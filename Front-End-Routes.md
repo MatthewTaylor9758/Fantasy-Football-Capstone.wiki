@@ -2,6 +2,7 @@ The react components will have the following structure:
 ```
 Root
   BrowserRouter
+    Provider
       App
         NavBar
         Main/Form
