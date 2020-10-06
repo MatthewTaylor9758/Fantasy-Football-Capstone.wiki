@@ -38,23 +38,19 @@
 </ul>
 </ul>
 
-## Taken-Players
+## Players
 
 <ul>
-<li>GET 'api/takenPlayers'</li>
+<li>GET 'api/players'</li>
 <ul>
-<li>Gets all of the taken players from the database</li>
+<li>Gets all of the players from the database</li>
 </ul>
-<li>GET 'api/takenPlayers/:playerId'</li>
+<li>GET 'api/players/:playerId'</li>
 <ul>
-<li>Gets a single taken player based on the playerId</li>
+<li>Gets a single player based on the playerId</li>
 </ul>
-<li>POST 'api/takenPlayers'</li>
+<li>PUT 'api/players/:playerId'</li>
 <ul>
-<li>Adds a new player to the taken players table</li>
-</ul>
-<li>DELETE 'api/takenPlayers/:playerId'</li>
-<ul>
-<li>Removes a player from the taken players table</li>
+<li>Changes a player's 'available' status</li>
 </ul>
 </ul>
