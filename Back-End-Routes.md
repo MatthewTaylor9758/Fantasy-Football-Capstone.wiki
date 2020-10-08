@@ -3,10 +3,6 @@
 ## Users
 
 <ul>
-<li>GET 'api/users'</li>
-<ul>
-<li>Get all users in the database</li>
-</ul>
 <li>GET 'api/users/:userId'</li>
 <ul>
 <li>Get a user based on a userId</li>
@@ -38,6 +34,27 @@
 </ul>
 </ul>
 
+## Leagues
+
+<ul>
+<li>GET 'api/leagues/:leagueId'</li>
+<ul>
+<li>Get a league based on a leagueId</li>
+</ul>
+<li>POST 'api/leagues'</li>
+<ul>
+<li>Create a new league/li>
+</ul>
+<li>PUT 'api/leagues/:teamId'</li>
+<ul>
+<li>Adds a team to a league</li>
+</ul>
+<li>DELETE 'api/leagues/:teamId'</li>
+<ul>
+<li>Removes a team from a league</li>
+</ul>
+</ul>
+
 ## Players
 
 <ul>
@@ -52,5 +69,26 @@
 <li>PUT 'api/players/:playerId'</li>
 <ul>
 <li>Changes a player's 'available' status</li>
+</ul>
+</ul>
+
+## FFSplayers
+
+<ul>
+<li>GET 'api/ffsplayers/:ffsplayerId'</li>
+<ul>
+<li>Get a ffsplayer based on a ffsplayerId</li>
+</ul>
+<li>POST 'api/ffsplayers'</li>
+<ul>
+<li>Create a new ffsplayer</li>
+</ul>
+<li>PUT 'api/ffsplayers/:ffsplayerId'</li>
+<ul>
+<li>Updates the team and/or league of the ffsplayer</li>
+</ul>
+<li>DELETE 'api/ffsplayers/:ffsplayerId'</li>
+<ul>
+<li>Removes a ffsplayer from the database</li>
 </ul>
 </ul>
