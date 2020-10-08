@@ -10,7 +10,21 @@
 | updatedAt | datetime | not null |
 
 <ul>
-<li>Users have one team(for now).</li>
+<li>Users have many teams.</li>
+<li>Users have one league.</li>
+</ul>
+
+# Leagues
+
+| Column Name | Data Type | Details |
+| ----------- | --------- | ------- |
+| id | integer | not null, unique, primary key |
+| name | string | not null | 
+| commish_id | integer | not null |
+
+<ul>
+<li>Leagues have many teams.</li>
+<li>Leagues belongTo one user</li>
 </ul>
 
 # Teams
@@ -19,9 +33,12 @@
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key, unique |
 | name | string | not null |
+| owner_id | integer | not null |
+| league_id | integer | not null |
 
 <ul>
-<li>Teams have many players</li>
+<li>Teams have many FFSplayers</li>
+<li>Teams belongTo one league</li>
 </ul>
 
 # Players
@@ -40,3 +57,14 @@
 | college | string | not null |
 | available | boolean | not null |
 
+#FFSPlayers
+
+| Column Name | Data Type | Details |
+| ----------- | --------- | ------- |
+| id | integer | not null, unique, primary key |
+| player_id | integer | not null |
+| team_id | integer | not null |
+
+<ul>
+<li>FFSplayers belongTo one team</li>
+</ul>
