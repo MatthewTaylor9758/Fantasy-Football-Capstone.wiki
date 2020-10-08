@@ -55,9 +55,8 @@
 | weight | integer | not null |
 | dob | string | not null |
 | college | string | not null |
-| available | boolean | not null |
 
-#FFSPlayers
+# FFSPlayers
 
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
